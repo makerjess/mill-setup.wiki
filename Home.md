@@ -25,3 +25,4 @@ If a shoulder is needed at the base of the angle, to prevent parts from sliding 
 The small toe clamp is similar to those used by Joe Piezinski (Joe Pie on Youtube).  
 
 
+![toe_clamp](https://user-images.githubusercontent.com/122682735/212776967-023d874a-fe47-490e-be3b-d3caf2873a9e.png)
