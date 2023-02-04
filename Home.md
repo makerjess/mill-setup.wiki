@@ -39,3 +39,20 @@ Customizable options include
 * Dowel hole start offset in both X and Y
 
 [Fixture Plate](https://github.com/makerjess/mill-setup/wiki/Fixture-Plate)
+
+# Coming Soon
+
+## Tap Follower
+Spring loaded tap follower
+
+## Lathe threading die holder
+Holder for lathe threading with a die
+
+## Shelf clamp
+A toe-clamp-like object with a step in the front for holding parts above a surface you do not want to damage with an optional clamp.
+
+## T-Slot nuts
+T-Slot nuts for hard-to-find sizes for things like rotary tables
+
+
+
