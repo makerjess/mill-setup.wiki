@@ -1,6 +1,4 @@
 
-
-
 # Base Cube
 The first structure is the base and defines the footprint for the gauge block.  The parameters are defined as
 * Height - Base block height
