@@ -26,4 +26,16 @@ Customizable Options include
 
 [Small Toe Clamp](https://github.com/makerjess/mill-setup/wiki/Toe-Clamp)
 
+## Fixture plate
 
+Customizable options include
+* Length
+* Width
+* Thickness
+* Threaded hole spacing in both X and Y
+* Threaded hold start offset in both X and Y
+* Add Dowel holes Yes or no
+* Dowel hole spacing in both X and Y
+* Dowel hole start offset in both X and Y
+
+[Fixture Plate](https://github.com/makerjess/mill-setup/wiki/Fixture-Plate)
