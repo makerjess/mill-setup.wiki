@@ -1,9 +1,17 @@
 # Open SCAD Milling Fixtures Wiki
+When I create a new tool, I draw it in CAD and 3D print a model of the item.  This allows iterating with the printed part before making chips or purchasing a tool.  Some things like the Angle Block can be used directly (WARNING: the angle may not be exact) and other things like clamps are not strong enough and exist only for checking sizes and dimensions.
 
-[Angle Gauge Block](https://github.com/makerjess/mill-setup/wiki/Angle-Gauge-Block-Explained)
+# Usage 
+These items use [Open SCAD](https://openscad.org) The Programmers Solid 3D CAD Modeller.  Once a file is loaded into OpenSCAD, the customizer panel on the right-hand side is visible.  Open the Parameters and customize the part.  Use the render function (the cube with an hourglass or F6 on a PC).  When it completes rendering press the STL icon above the code to generate a 3D printable file.  
 
-***
+Projects
+
+## Angle Block
+Status: Usable
+
+
+
 ## Small toe clamp
-The small toe clamp is similar to those used by Joe Piezinski (Joe Pie on Youtube).  
+
 
 ![toe_clamp](https://user-images.githubusercontent.com/122682735/212777105-06daa100-e585-4f6c-becd-ea0487c7f2df.png)
