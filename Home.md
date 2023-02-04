@@ -8,7 +8,7 @@ Projects
 
 ## Angle Block
 
-Options include
+Customizable Options include
 * Height
 * Length
 * Width
@@ -19,7 +19,7 @@ Options include
 
 ## Small toe clamp
 
-Options include
+Customizable Options include
 * Length
 * Width
 * Screw Size
