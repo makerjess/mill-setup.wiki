@@ -7,9 +7,23 @@ These items use [Open SCAD](https://openscad.org) The Programmers Solid 3D CAD M
 Projects
 
 ## Angle Block
+
+Options include
+* Height
+* Length
+* Width
+* Shoulder or none
+* Thickness
+
 [Angle Block](https://github.com/makerjess/mill-setup/wiki/Angle-Block)
 
 ## Small toe clamp
+
+Options include
+* Length
+* Width
+* Screw Size
+
 [Small Toe Clamp](https://github.com/makerjess/mill-setup/wiki/Toe-Clamp)
 
 
