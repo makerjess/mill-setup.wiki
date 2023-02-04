@@ -1,12 +1,8 @@
-# Angle Blocks
-
 ## Angle block with shoulder
 
 ![angle_jig](https://user-images.githubusercontent.com/122682735/216775238-ecea389f-a567-49c2-ab9a-7cd780721618.png)
 
-
 ## Basic Angle Block
-
 
 ![angle_jig_10_flat](https://user-images.githubusercontent.com/122682735/216775175-649fcf7e-7352-4ed4-985a-491d24d359c3.png)
 
